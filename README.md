@@ -1,53 +1,55 @@
-# Sanazora Labs — Official Website
+# Sanazora Labs
 
-A production-quality, responsive website for **Sanazora Labs** (*Beyond Technology*), built with React, Vite, Tailwind CSS, Framer Motion, and Lucide icons.
+Official website for **Sanazora Labs** (Beyond Technology).
 
-## Tech Stack
+Built with React, Vite, Tailwind CSS, Framer Motion, and Lucide icons.
 
-- React 18 + Vite 6
-- React Router v6 (code-split lazy routes)
-- Tailwind CSS v3 (custom Sanazora brand token system)
-- Framer Motion (reduced-motion safe)
-- Lucide React icons
-
-## Local Development
+## Getting Started
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Production Build
+## Build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Configuration Before Deployment
+## Project Structure
 
-1. Copy `.env.example` to `.env`:
-   - `VITE_SITE_URL`: Your production URL (e.g. `https://sanazoralabs.com`).
-   - `VITE_CONTACT_EMAIL`: Your verified business email address.
-   - `VITE_WHATSAPP_NUMBER`: WhatsApp digits with country code (no `+` or spaces).
-   - `VITE_LOCATION`: Optional location shown on the Contact page when provided.
-   - `VITE_FORM_ENDPOINT`: Optional form endpoint (Formspree, Basin, or custom REST API accepting JSON `POST`).
-   - `VITE_SOCIAL_*`: Live URLs for LinkedIn, GitHub, Instagram, and X.
+```
+public/          Favicons, OG cover, robots.txt, sitemap.xml
+src/
+  assets/        Brand marks and service photography
+  components/    Layout, navigation, preloader, interactive previews
+  config/        Site configuration and contact helpers (site.js)
+  data/          Navigation, services, projects, and about content
+  pages/         Home, About, Services, Portfolio, Contact, 404
+```
 
-2. Update domain placeholders in:
-   - `public/robots.txt`
-   - `public/sitemap.xml`
+## Environment Variables
 
-3. Adding Real Portfolio Projects:
-   - Save project visuals in `src/assets/`.
-   - Import and add entries inside `src/data/projects.js` with `isDemo: false`.
-   - Remove demonstration concepts whenever you are ready.
+Copy `.env.example` to `.env` before deploying and fill in your details:
 
-4. Connecting a Real Form Backend:
-   - Set `VITE_FORM_ENDPOINT` to a Formspree/Basin endpoint or your own API endpoint.
-   - The form submits JSON `{ name, email, company, service, budget, message, source }`.
-   - When unset, the form gracefully validates input and provides a pre-filled `mailto:` draft (if `VITE_CONTACT_EMAIL` is set) and one-click brief copy fallback—no fake submissions.
+| Variable | Purpose |
+| --- | --- |
+| `VITE_SITE_URL` | Live site URL for canonical links and Open Graph metadata |
+| `VITE_CONTACT_EMAIL` | Business email address for direct contact and mailto fallback |
+| `VITE_WHATSAPP_NUMBER` | WhatsApp digits with country code (no `+` or spaces) |
+| `VITE_LOCATION` | Optional location displayed on the Contact page |
+| `VITE_FORM_ENDPOINT` | Optional JSON POST endpoint (Formspree, Basin, or custom API) |
+| `VITE_SOCIAL_LINKEDIN` | LinkedIn profile URL |
+| `VITE_SOCIAL_GITHUB` | GitHub profile URL |
+| `VITE_SOCIAL_INSTAGRAM` | Instagram profile URL |
+| `VITE_SOCIAL_X` | X profile URL |
 
-## Hosting Note (SPA Routing)
+When `VITE_FORM_ENDPOINT` is unset, the contact form validates input and offers an email draft (if `VITE_CONTACT_EMAIL` is set) or a one-click copy of the inquiry brief.
 
-Configure your host (Vercel, Netlify, Cloudflare Pages, Nginx) to rewrite unknown paths to `index.html` so direct navigation to `/about`, `/services`, `/portfolio`, and `/contact` works cleanly.
+## Deployment Notes
+
+- Update `https://your-domain.com` in `public/robots.txt` and `public/sitemap.xml`.
+- Configure your host (Vercel, Netlify, Cloudflare Pages, or Nginx) to rewrite unknown paths to `index.html` for client-side routing.
+- To publish real projects, add images to `src/assets/` and update `src/data/projects.js` with `isDemo: false`.

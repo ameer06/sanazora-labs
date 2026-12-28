@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 const CINEMATIC_EASE = [0.22, 1, 0.36, 1];
 
 /**
- * Restrained cinematic vertical reveal — no bouncy springs.
+ * Scroll-triggered vertical fade reveal.
  */
 export default function Reveal({
   children,

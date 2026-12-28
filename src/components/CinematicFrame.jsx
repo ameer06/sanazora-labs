@@ -4,10 +4,8 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 const EASE = [0.22, 1, 0.36, 1];
 
 /**
- * Reusable razor-sharp (0px) cinematic frame with:
- * - Smooth clip-path curtain reveal on scroll entry
- * - Subtle continuous vertical parallax on the inner media element
- * Automatically respects `<MotionConfig reducedMotion="user">`.
+ * Scroll-reveal frame with optional vertical parallax.
+ * Respects `<MotionConfig reducedMotion="user">`.
  */
 export default function CinematicFrame({
   children,

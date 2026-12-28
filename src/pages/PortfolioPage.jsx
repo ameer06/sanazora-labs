@@ -32,7 +32,7 @@ export default function PortfolioPage() {
             index="01"
             eyebrow="Portfolio"
             title="Live concepts built with real architecture."
-            description="Every entry below runs directly in your browser as an interactive HTML/CSS demonstration, clearly labelled as concept work rather than fictional client projects."
+            description="Interactive demonstration concepts running directly in your browser. Real client projects will be published here as they launch."
           />
 
           {/* Crisp underline category filter bar (horizontal scroll on mobile, no wrapped underline glitch) */}
@@ -71,7 +71,7 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      {/* Stacked cinematic interactive showcases */}
+      {/* Project list */}
       <section className="pb-8 sm:pb-12 lg:pb-20">
         <div className="container-shell">
           {filteredProjects.map((project, idx) => (

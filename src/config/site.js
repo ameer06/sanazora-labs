@@ -1,9 +1,6 @@
 /**
- * Central site configuration for Sanazora Labs.
- *
- * Replace the placeholder values below with your verified business details
- * before deploying to production. No fake contact details or credentials
- * should be committed here.
+ * Site configuration for Sanazora Labs.
+ * Set real values via environment variables (see .env.example) before deploying.
  */
 export const SITE_CONFIG = {
   name: 'Sanazora Labs',
@@ -19,14 +16,11 @@ export const SITE_CONFIG = {
   domain: import.meta.env.VITE_SITE_URL || '',
 
   /**
-   * Contact details — leave empty or set via environment variables until
-   * your real business channels are active.
-   *
-   * Supported env vars (create a `.env` file locally or configure in your host):
-   *   VITE_CONTACT_EMAIL=hello@your-domain.com
-   *   VITE_WHATSAPP_NUMBER=1234567890   (digits only with country code, no + or spaces)
-   *   VITE_LOCATION=City, Country
-   *   VITE_FORM_ENDPOINT=https://formspree.io/f/your-form-id
+   * Contact details. Configured via environment variables:
+   *   VITE_CONTACT_EMAIL
+   *   VITE_WHATSAPP_NUMBER (digits only with country code)
+   *   VITE_LOCATION
+   *   VITE_FORM_ENDPOINT
    */
   contact: {
     email: import.meta.env.VITE_CONTACT_EMAIL || '',

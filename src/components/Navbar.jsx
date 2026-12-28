@@ -134,7 +134,7 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* Whisper-thin 1px scroll progress hairline */}
+        {/* Scroll progress bar */}
         <motion.div
           aria-hidden="true"
           style={{ scaleX: progressScale, transformOrigin: '0% 50%' }}

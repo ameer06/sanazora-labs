@@ -1,12 +1,7 @@
 /**
- * Portfolio projects catalogue.
- *
- * All initial entries are clearly marked `isDemo: true` demonstration concepts
- * featuring live interactive HTML/CSS interface previews instead of static renders.
- *
- * To add a real client project:
- *   1. Append an entry below with `isDemo: false`.
- *   2. Provide either `image` (imported from `src/assets/`) or a custom `previewType`.
+ * Portfolio projects list.
+ * Initial entries are demonstration concepts (`isDemo: true`) with live UI previews.
+ * For client work, add an entry with `isDemo: false` and import its image from `src/assets/`.
  */
 export const PROJECT_CATEGORIES = [
   'All',

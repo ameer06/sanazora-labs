@@ -3,8 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 
 /**
- * Whisper-thin 1px progress sweep at the top edge of the viewport
- * whenever the user navigates between routes.
+ * Top progress bar shown on route changes.
  */
 export default function RouteProgressBar() {
   const { pathname } = useLocation();

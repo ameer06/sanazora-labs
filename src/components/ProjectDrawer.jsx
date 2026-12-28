@@ -79,7 +79,7 @@ export default function ProjectDrawer({ project, onClose }) {
 
               {project.isDemo && (
                 <p className="mt-3 font-sans text-[10px] uppercase leading-relaxed tracking-[0.14em] text-cloud/45">
-                  Note: Clearly labelled demonstration concept showcasing interface and engineering direction. Not commissioned client work.
+                  Demonstration concept illustrating interface and engineering direction.
                 </p>
               )}
 
