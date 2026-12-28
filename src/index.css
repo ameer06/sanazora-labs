@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #101827;
+    color: #F1F5F9;
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: #101827;
+    color: #F1F5F9;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  /* Crisp rectangular keyboard focus indicator */
+  :focus-visible {
+    outline: 1px solid #A5B4FC;
+    outline-offset: 4px;
+    border-radius: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-shell {
+    @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-16;
+  }
+
+  .mono-label {
+    @apply font-sans text-[11px] font-semibold uppercase tracking-[0.16em] text-lavender;
+  }
+
+  .mono-meta {
+    @apply font-sans text-[11px] font-medium uppercase tracking-[0.12em] tabular-nums text-cloud/55;
+  }
+
+  .hairline-t {
+    border-top: 1px solid rgba(165, 180, 252, 0.16);
+  }
+
+  .hairline-b {
+    border-bottom: 1px solid rgba(165, 180, 252, 0.16);
+  }
+
+  .hairline-frame {
+    border: 1px solid rgba(165, 180, 252, 0.18);
+  }
+
+  /* Sharp 0px architectural buttons (clean Inter title case) */
+  .btn-sharp-primary {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-none border border-white bg-white px-5 py-3 font-sans text-[13px] font-semibold tracking-[0.01em] text-navy transition-colors duration-300 ease-cinematic hover:border-lavender hover:bg-lavender sm:px-7;
+  }
+
+  .btn-sharp-secondary {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-none border border-lavender/35 bg-transparent px-5 py-3 font-sans text-[13px] font-medium tracking-[0.01em] text-white transition-colors duration-300 ease-cinematic hover:border-white hover:bg-white/5 sm:px-7;
+  }
+
+  /* Editorial underline action link (clean Inter title case) */
+  .link-rule {
+    @apply inline-flex items-center gap-2 border-b border-lavender/40 pb-1 font-sans text-[13px] font-medium tracking-[0.01em] text-white transition-colors duration-200 hover:border-white hover:text-lavender;
+  }
+
+  /* Bare underline-only studio brief inputs */
+  .input-underline {
+    @apply w-full rounded-none border-0 border-b border-lavender/25 bg-transparent px-0 py-3.5 text-base text-white placeholder:text-cloud/35 transition-colors duration-200 focus:border-white focus:outline-none;
+  }
+
+  select.input-underline option {
+    background-color: #101827;
+    color: #F1F5F9;
+  }
+
+  /* Subtle matte diagonal sheen for sharp 0px image loading placeholders */
+  .skeleton-sheen {
+    background-color: #0B111D;
+    background-image: linear-gradient(
+      115deg,
+      rgba(11, 17, 29, 1) 0%,
+      rgba(11, 17, 29, 1) 36%,
+      rgba(32, 43, 70, 0.55) 50%,
+      rgba(11, 17, 29, 1) 64%,
+      rgba(11, 17, 29, 1) 100%
+    );
+    background-size: 240% 100%;
+    animation: sanazora-sheen 1.65s ease-in-out infinite;
+  }
+
+  .loader-bar-sweep {
+    animation: sanazora-bar-sweep 1.25s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+
+  .preloader-emblem-sheen {
+    background: linear-gradient(
+      112deg,
+      transparent 0%,
+      transparent 34%,
+      rgba(224, 231, 255, 0.25) 43%,
+      rgba(255, 255, 255, 0.85) 50%,
+      rgba(224, 231, 255, 0.25) 57%,
+      transparent 66%,
+      transparent 100%
+    );
+    mix-blend-mode: screen;
+  }
+}
+
+@keyframes sanazora-sheen {
+  0% {
+    background-position: 120% 0;
+  }
+  100% {
+    background-position: -120% 0;
+  }
+}
+
+@keyframes sanazora-bar-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
