@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Update this URL after deploying to your production domain.
-Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://sanazora-labs.mohamedameerudeen2006.workers.dev/sitemap.xml

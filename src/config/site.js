@@ -13,7 +13,7 @@ export const SITE_CONFIG = {
    * Production domain (used for canonical URLs & Open Graph metadata).
    * Example: 'https://sanazoralabs.com'
    */
-  domain: import.meta.env.VITE_SITE_URL || '',
+  domain: import.meta.env.VITE_SITE_URL || 'https://sanazora-labs.mohamedameerudeen2006.workers.dev',
 
   /**
    * Contact details. Configured via environment variables:
