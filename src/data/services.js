@@ -12,7 +12,7 @@ export const SERVICES = [
     icon: 'Globe',
     image: serviceWebImg,
     imageAlt:
-      'Dark matte aluminum laptop on a concrete studio desk under crisp directional window light representing Web Development at Sanazora Labs',
+      'Over-the-shoulder studio view of a developer building a responsive desktop and mobile website layout on a laptop and widescreen monitor',
     tagline: 'Fast, responsive websites engineered to convert and scale.',
     shortDescription:
       'Modern business websites, landing pages, e-commerce stores, and custom web applications crafted for performance and clarity.',
@@ -35,7 +35,7 @@ export const SERVICES = [
     icon: 'Cpu',
     image: serviceSoftwareImg,
     imageAlt:
-      'Precision-machined dark anodized aluminum hardware fins in geometric symmetry representing Software Development and systems engineering',
+      'Close-up dark studio photograph of a software engineer coding across dual monitors with a minimalist mechanical keyboard',
     tagline: 'Tailored software systems built around real business workflows.',
     shortDescription:
       'Custom business software, CRM solutions, management platforms, and reliable API integrations designed for operational efficiency.',
@@ -58,7 +58,7 @@ export const SERVICES = [
     icon: 'Sparkles',
     image: serviceAiImg,
     imageAlt:
-      'Optical glass prisms and frosted crystal slabs refracting a clean beam of light across dark slate representing AI and Automation',
+      'Over-the-shoulder studio shot of a technologist designing an automated AI workflow node graph and assistant interface on a widescreen display',
     tagline: 'Intelligent automation that removes friction from everyday work.',
     shortDescription:
       'AI chatbot integration, business workflow automation, AI-powered applications, and practical intelligent business solutions.',
@@ -81,7 +81,7 @@ export const SERVICES = [
     icon: 'Layers',
     image: serviceDesignImg,
     imageAlt:
-      'Overhead studio flat-lay of architectural grid vellum sheets, dark slate and white tonal swatches, and a black aluminum drafting ruler representing UI/UX Design',
+      'Close-up studio view of a designer using a stylus on a digital tablet to refine mobile UI wireframes and component layouts',
     tagline: 'Purposeful interfaces and cohesive visual systems that earn trust.',
     shortDescription:
       'Website UI/UX design, brand identity and logo systems, graphic design, and polished social media creatives.',
@@ -104,7 +104,7 @@ export const SERVICES = [
     icon: 'TrendingUp',
     image: serviceGrowthImg,
     imageAlt:
-      'Minimal dark slate-concrete architectural steps rising toward natural daylight representing Digital Growth and forward momentum',
+      'Over-the-shoulder studio shot of a strategist analysing SEO rankings and organic traffic charts on a laptop',
     tagline: 'Strengthening visibility, speed, and reach across digital channels.',
     shortDescription:
       'Search engine optimisation, website performance optimisation, digital presence improvement, and structured digital marketing solutions.',
