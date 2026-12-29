@@ -5,10 +5,11 @@ import Reveal, { HairlineRule } from '../components/Reveal';
 import SectionHeading from '../components/SectionHeading';
 import SeoHead from '../components/SeoHead';
 import { SITE_CONFIG, getMailtoHref, getWhatsAppHref } from '../config/site';
-import { SERVICES } from '../data/services';
+import { SERVICES, STARTER_PLAN } from '../data/services';
 
 const BUDGET_OPTIONS = [
   'To be discussed',
+  STARTER_PLAN.budgetOption,
   'Under ₹10,000',
   '₹10,000 to ₹25,000',
   '₹25,000 to ₹50,000',
@@ -67,6 +68,7 @@ export default function ContactPage() {
 
   const uniqueServiceOptions = [
     ...new Set([
+      STARTER_PLAN.serviceOption,
       ...SERVICES.map((s) => s.title),
       'Business Website',
       'AI Application',
@@ -76,10 +78,17 @@ export default function ContactPage() {
   ];
 
   useEffect(() => {
-    const requested = searchParams.get('service');
-    if (requested && uniqueServiceOptions.includes(requested)) {
-      setFormData((prev) => ({ ...prev, service: requested }));
-    }
+    const requestedService = searchParams.get('service');
+    const requestedBudget = searchParams.get('budget');
+    setFormData((prev) => ({
+      ...prev,
+      ...(requestedService && uniqueServiceOptions.includes(requestedService)
+        ? { service: requestedService }
+        : {}),
+      ...(requestedBudget && BUDGET_OPTIONS.includes(requestedBudget)
+        ? { budget: requestedBudget }
+        : {}),
+    }));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchParams]);
 

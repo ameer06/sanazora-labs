@@ -42,9 +42,7 @@ Copy `.env.example` to `.env` before deploying and fill in your details:
 | `VITE_LOCATION` | Optional location displayed on the Contact page |
 | `VITE_FORM_ENDPOINT` | Optional JSON POST endpoint (Formspree, Basin, or custom API) |
 | `VITE_SOCIAL_LINKEDIN` | LinkedIn profile URL |
-| `VITE_SOCIAL_GITHUB` | GitHub profile URL |
 | `VITE_SOCIAL_INSTAGRAM` | Instagram profile URL |
-| `VITE_SOCIAL_X` | X profile URL |
 
 When `VITE_FORM_ENDPOINT` is unset, the contact form validates input and offers an email draft (if `VITE_CONTACT_EMAIL` is set) or a one-click copy of the inquiry brief.
 

@@ -6,6 +6,7 @@ import EditorialImage from '../components/EditorialImage';
 import Reveal, { HairlineRule } from '../components/Reveal';
 import SectionHeading from '../components/SectionHeading';
 import SeoHead from '../components/SeoHead';
+import StarterPlanBand from '../components/StarterPlanBand';
 import { SERVICES } from '../data/services';
 
 export default function ServicesPage() {
@@ -42,6 +43,9 @@ export default function ServicesPage() {
           </Reveal>
         </div>
       </section>
+
+      {/* Featured ₹499 / month starter offer */}
+      <StarterPlanBand compact />
 
       {/* Alternating 16:10 visual plates + hairline-ruled service details */}
       <section className="pb-8 sm:pb-12 lg:pb-20">

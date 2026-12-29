@@ -23,9 +23,9 @@ export const SITE_CONFIG = {
    *   VITE_FORM_ENDPOINT
    */
   contact: {
-    email: import.meta.env.VITE_CONTACT_EMAIL || '',
+    email: import.meta.env.VITE_CONTACT_EMAIL || 'sanazoralabs@gmail.com',
     emailPlaceholder: 'Configure VITE_CONTACT_EMAIL',
-    whatsappNumber: import.meta.env.VITE_WHATSAPP_NUMBER || '',
+    whatsappNumber: import.meta.env.VITE_WHATSAPP_NUMBER || '918838358734',
     whatsappMessage:
       'Hello Sanazora Labs, I would like to discuss a project.',
     location: import.meta.env.VITE_LOCATION || '',
@@ -52,22 +52,10 @@ export const SITE_CONFIG = {
       handle: 'Set VITE_SOCIAL_LINKEDIN',
     },
     {
-      id: 'github',
-      label: 'GitHub',
-      url: import.meta.env.VITE_SOCIAL_GITHUB || '',
-      handle: 'Set VITE_SOCIAL_GITHUB',
-    },
-    {
       id: 'instagram',
       label: 'Instagram',
-      url: import.meta.env.VITE_SOCIAL_INSTAGRAM || '',
-      handle: 'Set VITE_SOCIAL_INSTAGRAM',
-    },
-    {
-      id: 'x',
-      label: 'X (Twitter)',
-      url: import.meta.env.VITE_SOCIAL_X || '',
-      handle: 'Set VITE_SOCIAL_X',
+      url: import.meta.env.VITE_SOCIAL_INSTAGRAM || 'https://www.instagram.com/sanazora_labs/',
+      handle: '@sanazora_labs',
     },
   ],
 };

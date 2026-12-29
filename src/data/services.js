@@ -123,3 +123,26 @@ export const SERVICES = [
 ];
 
 export const HOME_FEATURED_SERVICES = SERVICES.filter((s) => s.featuredOnHome);
+
+export const STARTER_PLAN = {
+  eyebrow: 'Starter Plan',
+  badge: 'Dynamic & Responsive',
+  title: 'Dynamic Responsive Website',
+  description:
+    'A modern, mobile-friendly website built for small businesses ready to go online fast without high upfront cost.',
+  priceLabel: 'Monthly Plan',
+  price: '₹499',
+  billingCycle: '/ month',
+  billingNote: '₹499 for one month. Transparent monthly pricing.',
+  features: [
+    'Dynamic, easy-to-update pages',
+    'Mobile & tablet responsive design',
+    'Clean modern UI & fast load speed',
+    'SEO-ready page structure',
+    'WhatsApp & email enquiry integration',
+    'Direct support from Sanazora Labs',
+  ],
+  serviceOption: 'Dynamic Responsive Website (₹499/mo)',
+  budgetOption: '₹499 for one month',
+  ctaLabel: 'Start at ₹499 / Month',
+};

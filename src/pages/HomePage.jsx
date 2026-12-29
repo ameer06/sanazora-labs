@@ -10,6 +10,7 @@ import Reveal, { HairlineRule } from '../components/Reveal';
 import SectionHeading from '../components/SectionHeading';
 import SeoHead from '../components/SeoHead';
 import ServiceSplitIndex from '../components/ServiceSplitIndex';
+import StarterPlanBand from '../components/StarterPlanBand';
 import { WHY_CHOOSE_ITEMS } from '../data/about';
 import { PROJECTS } from '../data/projects';
 
@@ -167,8 +168,11 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* B2. FEATURED ₹499 / MONTH STARTER PLAN */}
+      <StarterPlanBand />
+
       {/* C. WHY CHOOSE SANAZORA LABS */}
-      <section className="bg-navy-deep py-16 sm:py-24 lg:py-36">
+      <section className="py-16 sm:py-24 lg:py-36">
         <div className="container-shell">
           <div className="grid gap-10 sm:gap-14 lg:grid-cols-12 lg:items-start">
             <div className="min-w-0 lg:col-span-5">
@@ -204,7 +208,7 @@ export default function HomePage() {
       </section>
 
       {/* D. FEATURED PROJECTS */}
-      <section className="py-16 sm:py-24 lg:py-36">
+      <section className="bg-navy-deep py-16 sm:py-24 lg:py-36">
         <div className="container-shell">
           <div className="flex flex-col justify-between gap-6 sm:gap-8 lg:flex-row lg:items-end">
             <SectionHeading
