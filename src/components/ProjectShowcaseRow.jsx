@@ -28,9 +28,15 @@ export default function ProjectShowcaseRow({ project, idx = 0, onSelect }) {
             <span className="mono-meta">
               {project.isDemo ? 'Interactive Concept · Not Client Work' : project.caseStudyScope}
             </span>
-            <span className="mono-meta hidden text-lavender/70 sm:inline">
-              Try controls above
-            </span>
+            {project.isDemo ? (
+              <span className="mono-meta hidden text-lavender/70 sm:inline">
+                Try controls above
+              </span>
+            ) : (
+              <span className="mono-meta text-lavender">
+                {project.status || 'Live'}
+              </span>
+            )}
           </div>
         </div>
 
@@ -59,14 +65,27 @@ export default function ProjectShowcaseRow({ project, idx = 0, onSelect }) {
             {project.technologies.join(' · ')}
           </p>
 
-          <button
-            type="button"
-            onClick={() => onSelect(project)}
-            className="link-rule mt-6 min-h-[44px] sm:mt-7 sm:min-h-0"
-          >
-            View Project
-            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-          </button>
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 sm:mt-7">
+            <button
+              type="button"
+              onClick={() => onSelect(project)}
+              className="link-rule min-h-[44px] sm:min-h-0"
+            >
+              View Project
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="link-rule min-h-[44px] text-lavender sm:min-h-0"
+              >
+                Visit Live Site
+                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </a>
+            )}
+          </div>
         </Reveal>
       </div>
     </article>

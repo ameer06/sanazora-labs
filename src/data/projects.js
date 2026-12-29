@@ -1,7 +1,9 @@
+import dentalForgeImg from '../assets/project-dental-forge.jpg';
+
 /**
  * Portfolio projects list.
- * Initial entries are demonstration concepts (`isDemo: true`) with live UI previews.
- * For client work, add an entry with `isDemo: false` and import its image from `src/assets/`.
+ * Real client releases use `isDemo: false` with imported visuals.
+ * Remaining entries are demonstration concepts (`isDemo: true`) with live UI previews.
  */
 export const PROJECT_CATEGORIES = [
   'All',
@@ -12,8 +14,33 @@ export const PROJECT_CATEGORIES = [
 
 export const PROJECTS = [
   {
-    id: 'corporate-web-presence',
+    id: 'dental-forge-technologies',
     index: '01',
+    slug: 'dental-forge-technologies',
+    title: 'Dental Forge Technologies LLP',
+    category: 'Business Website',
+    isDemo: false,
+    image: dentalForgeImg,
+    imageAlt:
+      'Dark studio mockup presenting the live Dental Forge Technologies LLP digital dental laboratory website',
+    shortDescription:
+      'A clean, responsive digital dental laboratory website built for dentists, clinics, and hospitals with clear case submission and quote flows.',
+    overview:
+      'Developed as a freelance client project for Dental Forge Technologies LLP, presenting their CAD/CAM restoration services with structured navigation, product clarity, and direct enquiry pathways for dental clinics and practitioners.',
+    highlights: [
+      'Responsive multi-section layout built for desktop and mobile viewports',
+      'Clear presentation of digital dental laboratory services and zirconia restorations',
+      'Direct case submission, quote request, and WhatsApp contact actions',
+      'Fast frontend delivery with React, Vite, and Tailwind CSS',
+    ],
+    technologies: ['React', 'Vite', 'Tailwind CSS'],
+    liveUrl: 'https://www.dentalforgetech.com/',
+    caseStudyScope: 'Freelance Client Website',
+    status: 'Live Client Project',
+  },
+  {
+    id: 'corporate-web-presence',
+    index: '02',
     slug: 'business-website-showcase',
     title: 'Modern Corporate Web Presence',
     category: 'Business Website',
@@ -39,7 +66,7 @@ export const PROJECTS = [
   },
   {
     id: 'ai-workflow-application',
-    index: '02',
+    index: '03',
     slug: 'ai-powered-application-concept',
     title: 'AI-Powered Workflow Application',
     category: 'AI Application',
@@ -65,7 +92,7 @@ export const PROJECTS = [
   },
   {
     id: 'business-management-platform',
-    index: '03',
+    index: '04',
     slug: 'business-management-platform-concept',
     title: 'Business Management Platform',
     category: 'Management Platform',

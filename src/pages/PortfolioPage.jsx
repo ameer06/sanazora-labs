@@ -32,7 +32,7 @@ export default function PortfolioPage() {
             index="01"
             eyebrow="Portfolio"
             title="Live concepts built with real architecture."
-            description="Interactive demonstration concepts running directly in your browser. Real client projects will be published here as they launch."
+            description="Selected freelance client work alongside interactive demonstration concepts running directly in your browser."
           />
 
           {/* Crisp underline category filter bar (horizontal scroll on mobile, no wrapped underline glitch) */}

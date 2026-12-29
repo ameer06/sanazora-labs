@@ -213,9 +213,9 @@ export default function HomePage() {
           <div className="flex flex-col justify-between gap-6 sm:gap-8 lg:flex-row lg:items-end">
             <SectionHeading
               index="04"
-              eyebrow="Selected Concepts"
-              title="Interactive portfolio showcases."
-              description="Live HTML/CSS demonstration concepts illustrating our design and engineering standards. Real client releases will replace these as they launch."
+              eyebrow="Selected Work"
+              title="Client projects and interactive concepts."
+              description="Featured freelance client work alongside live demonstration blueprints illustrating our design and engineering standards."
             />
             <Reveal delay={0.08}>
               <Link to="/portfolio" className="link-rule">
