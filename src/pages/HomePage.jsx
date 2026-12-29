@@ -13,6 +13,7 @@ import ServiceSplitIndex from '../components/ServiceSplitIndex';
 import StarterPlanBand from '../components/StarterPlanBand';
 import { WHY_CHOOSE_ITEMS } from '../data/about';
 import { PROJECTS } from '../data/projects';
+import { STARTER_PLAN } from '../data/services';
 
 const EASE = [0.22, 1, 0.36, 1];
 
@@ -30,7 +31,8 @@ export default function HomePage() {
     <>
       <SeoHead
         path="/"
-        description="We help businesses transform ideas into powerful digital experiences through innovative software, intelligent automation and modern technology."
+        fullTitle="Websites Starting at Just ₹499 | Sanazora Labs"
+        description="Get your professional website starting at just ₹499! Affordable, modern, responsive website solutions for businesses, startups, and individuals. Get started with Sanazora Labs."
       />
 
       {/* FULL-VIEWPORT EDITORIAL POSTER HERO */}
@@ -57,26 +59,30 @@ export default function HomePage() {
         />
 
         <div className="container-shell relative z-10 min-w-0">
-          {/* Quiet brand metadata line */}
+          {/* Top hook metadata bar */}
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: EASE }}
-            className="mb-6 flex flex-wrap items-center gap-x-3 gap-y-1 sm:mb-8 lg:mb-10"
+            className="mb-5 flex flex-wrap items-center gap-x-4 gap-y-1 sm:mb-7 lg:mb-9"
           >
             <span className="mono-label">Sanazora Labs</span>
             <span className="mono-meta">Beyond Technology</span>
+            <span className="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-white">
+              · ₹499 for one month
+            </span>
           </motion.div>
 
-          {/* Massive pure-white display headline */}
+          {/* Primary hook headline above the fold */}
           <div className="overflow-hidden pb-[0.12em]">
             <motion.h1
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.85, delay: 0.08, ease: EASE }}
-              className="max-w-5xl break-words text-[clamp(2.15rem,8.6vw,6.25rem)] font-bold leading-[1.02] tracking-[-0.035em] text-white sm:leading-[0.98]"
+              className="max-w-5xl break-words text-[clamp(2.35rem,8.8vw,6.4rem)] font-bold leading-[1.01] tracking-[-0.035em] text-white sm:leading-[0.98]"
             >
-              Building Digital Experiences Beyond Technology.
+              Websites Starting at Just{' '}
+              <span className="text-lavender">₹499.</span>
             </motion.h1>
           </div>
 
@@ -86,31 +92,34 @@ export default function HomePage() {
             animate={{ scaleX: 1 }}
             transition={{ duration: 0.95, delay: 0.25, ease: EASE }}
             style={{ transformOrigin: 'left center' }}
-            className="mt-7 h-px w-full bg-lavender/25 sm:mt-10 lg:mt-14"
+            className="mt-7 h-px w-full bg-lavender/25 sm:mt-10 lg:mt-12"
             aria-hidden="true"
           />
 
-          {/* Bottom-aligned supporting copy + minimal CTA row */}
+          {/* Bottom-aligned supporting copy + clear CTAs */}
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.35, ease: EASE }}
             className="mt-6 grid gap-6 sm:mt-8 sm:gap-8 lg:grid-cols-12 lg:items-end"
           >
-            <p className="max-w-xl text-base leading-relaxed text-cloud/75 sm:text-lg lg:col-span-6">
-              We help businesses transform ideas into powerful digital experiences
-              through innovative software, intelligent automation and modern
-              technology.
+            <p className="max-w-xl text-base leading-relaxed text-cloud/80 sm:text-lg lg:col-span-6">
+              Affordable, modern, responsive websites for businesses, startups,
+              and individuals. Transform your ideas into powerful digital
+              experiences with Sanazora Labs.
             </p>
 
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-3.5 lg:col-span-6 lg:justify-end">
-              <Link to="/services" className="btn-sharp-primary w-full sm:w-auto">
-                Explore Our Services
+              <Link
+                to={`/contact?service=${encodeURIComponent(STARTER_PLAN.serviceOption)}&budget=${encodeURIComponent(STARTER_PLAN.budgetOption)}`}
+                className="btn-sharp-primary w-full sm:w-auto"
+              >
+                Get Your Website Today
                 <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
               </Link>
-              <Link to="/contact" className="btn-sharp-secondary w-full sm:w-auto">
-                Let&apos;s Talk
-              </Link>
+              <a href="#starter-plan" className="btn-sharp-secondary w-full sm:w-auto">
+                Explore Plans
+              </a>
             </div>
           </motion.div>
         </div>

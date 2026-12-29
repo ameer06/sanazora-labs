@@ -23,14 +23,16 @@ function upsertLink(rel, href) {
   el.setAttribute('href', href);
 }
 
-export default function SeoHead({ title, description, path = '/' }) {
+export default function SeoHead({ title, fullTitle, description, path = '/' }) {
   useEffect(() => {
-    const fullTitle = title
-      ? `${title} | ${SITE_CONFIG.name}`
-      : `${SITE_CONFIG.name} | ${SITE_CONFIG.tagline}`;
+    const resolvedTitle =
+      fullTitle ||
+      (title
+        ? `${title} | ${SITE_CONFIG.name}`
+        : `Websites Starting at Just ₹499 | ${SITE_CONFIG.name}`);
     const metaDesc = description || SITE_CONFIG.shortDescription;
 
-    document.title = fullTitle;
+    document.title = resolvedTitle;
 
     upsertMeta('meta[name="description"]', {
       name: 'description',
@@ -38,7 +40,7 @@ export default function SeoHead({ title, description, path = '/' }) {
     });
     upsertMeta('meta[property="og:title"]', {
       property: 'og:title',
-      content: fullTitle,
+      content: resolvedTitle,
     });
     upsertMeta('meta[property="og:description"]', {
       property: 'og:description',
@@ -50,7 +52,7 @@ export default function SeoHead({ title, description, path = '/' }) {
     });
     upsertMeta('meta[name="twitter:title"]', {
       name: 'twitter:title',
-      content: fullTitle,
+      content: resolvedTitle,
     });
     upsertMeta('meta[name="twitter:description"]', {
       name: 'twitter:description',
@@ -66,7 +68,7 @@ export default function SeoHead({ title, description, path = '/' }) {
       });
       upsertLink('canonical', canonical);
     }
-  }, [title, description, path]);
+  }, [title, fullTitle, description, path]);
 
   return null;
 }
