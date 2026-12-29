@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sanazora-labs.mohamedameerudeen2006.workers.dev/sitemap.xml
+Sitemap: https://sanazora-labs.sanazora.workers.dev/sitemap.xml

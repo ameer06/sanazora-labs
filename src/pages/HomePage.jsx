@@ -32,7 +32,7 @@ export default function HomePage() {
       <SeoHead
         path="/"
         fullTitle="Websites Starting at Just ₹499 | Sanazora Labs"
-        description="Get your professional website starting at just ₹499! Affordable, modern, responsive website solutions for businesses, startups, and individuals. Get started with Sanazora Labs."
+        description="Get your professional, responsive website starting at just ₹499 for one month with Sanazora Labs. Modern web solutions."
       />
 
       {/* FULL-VIEWPORT EDITORIAL POSTER HERO */}
