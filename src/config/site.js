@@ -32,12 +32,13 @@ export const SITE_CONFIG = {
   },
 
   /**
-   * Form submission endpoint (FormSubmit delivers directly to sanazoralabs@gmail.com).
-   * Override via VITE_FORM_ENDPOINT if switching to Formspree, Basin, or a custom API.
+   * Form submission endpoint (Web3Forms delivers directly to sanazoralabs@gmail.com).
+   * Override via VITE_FORM_ENDPOINT / VITE_WEB3FORMS_KEY if needed.
    */
   formEndpoint:
-    import.meta.env.VITE_FORM_ENDPOINT ||
-    'https://formsubmit.co/ajax/sanazoralabs@gmail.com',
+    import.meta.env.VITE_FORM_ENDPOINT || 'https://api.web3forms.com/submit',
+  web3formsKey:
+    import.meta.env.VITE_WEB3FORMS_KEY || '14a1be5e-a588-492c-894b-18516f04b274',
 
   /**
    * Social profile links.

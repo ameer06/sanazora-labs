@@ -135,16 +135,21 @@ export default function ContactPage() {
             Accept: 'application/json',
           },
           body: JSON.stringify({
+            ...(SITE_CONFIG.formEndpoint.includes('web3forms.com')
+              ? {
+                  access_key: SITE_CONFIG.web3formsKey,
+                  from_name: 'Sanazora Labs Website',
+                  subject: `Project Inquiry: ${formData.service} (${formData.fullName.trim()})`,
+                  replyto: formData.email.trim(),
+                  botcheck: '',
+                }
+              : {}),
             name: formData.fullName.trim(),
             email: formData.email.trim(),
-            _replyto: formData.email.trim(),
-            _subject: `Project Inquiry: ${formData.service} (${formData.fullName.trim()})`,
-            _template: 'table',
             company: formData.company.trim() || 'Not specified',
             service: formData.service,
             budget: formData.budget,
             message: formData.description.trim(),
-            source: 'sanazora-labs-website',
           }),
         });
 
