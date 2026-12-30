@@ -32,12 +32,12 @@ export const SITE_CONFIG = {
   },
 
   /**
-   * Optional third-party form submission endpoint (e.g. Formspree, Basin, or
-   * your own REST API). When empty, the contact form gracefully falls back to
-   * opening a pre-filled email draft (if email is configured) or copying the
-   * structured inquiry brief to clipboard.
+   * Form submission endpoint (FormSubmit delivers directly to sanazoralabs@gmail.com).
+   * Override via VITE_FORM_ENDPOINT if switching to Formspree, Basin, or a custom API.
    */
-  formEndpoint: import.meta.env.VITE_FORM_ENDPOINT || '',
+  formEndpoint:
+    import.meta.env.VITE_FORM_ENDPOINT ||
+    'https://formsubmit.co/ajax/sanazoralabs@gmail.com',
 
   /**
    * Social profile links.
@@ -62,11 +62,10 @@ export const SITE_CONFIG = {
 
 export function getMailtoHref({ subject = '', body = '' } = {}) {
   if (!SITE_CONFIG.contact.email) return null;
-  const params = new URLSearchParams();
-  if (subject) params.set('subject', subject);
-  if (body) params.set('body', body);
-  const query = params.toString();
-  return `mailto:${SITE_CONFIG.contact.email}${query ? `?${query}` : ''}`;
+  const parts = [];
+  if (subject) parts.push(`subject=${encodeURIComponent(subject)}`);
+  if (body) parts.push(`body=${encodeURIComponent(body)}`);
+  return `mailto:${SITE_CONFIG.contact.email}${parts.length ? `?${parts.join('&')}` : ''}`;
 }
 
 export function getWhatsAppHref(customMessage) {

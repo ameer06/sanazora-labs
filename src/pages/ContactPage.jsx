@@ -137,7 +137,10 @@ export default function ContactPage() {
           body: JSON.stringify({
             name: formData.fullName.trim(),
             email: formData.email.trim(),
-            company: formData.company.trim(),
+            _replyto: formData.email.trim(),
+            _subject: `Project Inquiry: ${formData.service} (${formData.fullName.trim()})`,
+            _template: 'table',
+            company: formData.company.trim() || 'Not specified',
             service: formData.service,
             budget: formData.budget,
             message: formData.description.trim(),
@@ -145,8 +148,13 @@ export default function ContactPage() {
           }),
         });
 
-        if (!response.ok) {
-          throw new Error(`Submission failed (${response.status})`);
+        const result = await response.json().catch(() => null);
+        if (
+          !response.ok ||
+          result?.success === false ||
+          result?.success === 'false'
+        ) {
+          throw new Error(result?.message || `Submission failed (${response.status})`);
         }
 
         setStatus('success');
