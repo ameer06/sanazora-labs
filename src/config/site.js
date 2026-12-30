@@ -49,8 +49,8 @@ export const SITE_CONFIG = {
     {
       id: 'linkedin',
       label: 'LinkedIn',
-      url: import.meta.env.VITE_SOCIAL_LINKEDIN || '',
-      handle: 'Set VITE_SOCIAL_LINKEDIN',
+      url: import.meta.env.VITE_SOCIAL_LINKEDIN || 'https://linkedin.com/company/sanazora-labs/',
+      handle: 'sanazora-labs',
     },
     {
       id: 'instagram',
